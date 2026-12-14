@@ -1,11 +1,11 @@
 #!/bin/bash
 
-echo "Starting SIT1 Job"
+echo "Starting SIT1 Deployment"
 
-echo "Files downloaded from GitHub:"
-ls -ltr
+echo "Server Name:"
+hostname
 
-echo "Executing SIT1 script:"
-bash sit1.sh
+echo "Deployment Time:"
+date
 
-echo "SIT1 Job Completed"
+echo "SIT1 Deployment Completed Successfully"
